@@ -1,0 +1,3 @@
+Canal,Nome,RX_MHz,TX_MHz,CTCSS_TX,CTCSS_RX,Modo
+1,Exemplo VHF,146.52000,,,,NFM
+2,Exemplo UHF,433.50000,,,,NFM
